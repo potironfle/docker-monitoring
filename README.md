@@ -3,6 +3,6 @@
 - cAdvisor doit tourner sur VM-PROD (port 8081)
 
 ## Installation
-git clone https://github.com/potironfle/docker-monitoring.git
-cd docker-monitoring
-docker-compose up -d
+- git clone https://github.com/potironfle/docker-monitoring.git
+- cd docker-monitoring
+- docker-compose up -d
